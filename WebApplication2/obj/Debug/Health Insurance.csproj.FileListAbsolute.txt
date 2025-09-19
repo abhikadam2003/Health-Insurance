@@ -2,3 +2,7 @@ C:\Users\Somnath mithari\source\repos\WebApplication2\WebApplication2\obj\Debug\
 C:\Users\Somnath mithari\source\repos\WebApplication2\WebApplication2\obj\Debug\Health Insurance.csproj.CoreCompileInputs.cache
 C:\Users\Somnath mithari\source\repos\WebApplication2\WebApplication2\obj\Debug\WebApplication2.dll
 C:\Users\Somnath mithari\source\repos\WebApplication2\WebApplication2\obj\Debug\WebApplication2.pdb
+C:\Users\Ruturaj patil\Downloads\WebApplication2\WebApplication2\WebApplication2\obj\Debug\Health Insurance.csproj.AssemblyReference.cache
+C:\Users\Ruturaj patil\Downloads\WebApplication2\WebApplication2\WebApplication2\obj\Debug\Health Insurance.csproj.CoreCompileInputs.cache
+C:\Users\Ruturaj patil\Downloads\WebApplication2\WebApplication2\WebApplication2\obj\Debug\WebApplication2.dll
+C:\Users\Ruturaj patil\Downloads\WebApplication2\WebApplication2\WebApplication2\obj\Debug\WebApplication2.pdb

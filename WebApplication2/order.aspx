@@ -2,8 +2,7 @@
 <asp:Content ID="Content1" ContentPlaceHolderID="head" runat="server">
     <style type="text/css">
         .auto-style5 {
-            height: 33px;
-            width: 469px;
+             width: 469px;
         }
         .auto-style6 {
             width: 469px;
@@ -58,7 +57,7 @@
                 </strong>
             </td>
             <td align="left" style="width: 3px">
-                <asp:DropDownList ID="DropDownList1" runat="server" DataSourceID="SqlDataSource2" DataTextField="Name" DataValueField="Name" Height="48px" Width="217px">
+                <asp:DropDownList ID="DropDownList1" runat="server" DataSourceID="SqlDataSource2" DataTextField="Name" DataValueField="Name" Width="228px" Height="42px">
                 </asp:DropDownList>
                 <asp:SqlDataSource ID="SqlDataSource2" runat="server" ConnectionString="<%$ ConnectionStrings:ConnectionString %>" SelectCommand="SELECT [Name] FROM [Addpolicy]"></asp:SqlDataSource>
             </td>
@@ -74,7 +73,7 @@
                 </strong>
             </td>
             <td align="left" style="width: 3px">
-                <asp:DropDownList ID="DropDownList2" runat="server" DataSourceID="SqlDataSource4" DataTextField="Amount" DataValueField="Amount" Height="49px" Width="221px">
+                <asp:DropDownList ID="DropDownList2" runat="server" DataSourceID="SqlDataSource4" DataTextField="Amount" DataValueField="Amount" Width="228px" Height="42px">
                 </asp:DropDownList>
                 <asp:SqlDataSource ID="SqlDataSource3" runat="server" ConnectionString="<%$ ConnectionStrings:ConnectionString %>" SelectCommand="SELECT [Amount] FROM [Addpolicy]"></asp:SqlDataSource>
             </td>

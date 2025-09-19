@@ -12,13 +12,14 @@
     </asp:ContentPlaceHolder>
     <style type="text/css">
         .auto-style2 {
-            height: 520px;
+            height: 441px;
         }
         .auto-style3 {
             text-align: justify;
         }
         .auto-style4 {
             height: 414px;
+            margin-right: 20px;
         }
         </style>
 </head>
@@ -33,9 +34,12 @@
             </tr>
             <tr>
                 <td>
-                    <table width="100%">
+                    &nbsp;</td>
+            </tr>
+        </table>
+                    <table width="100%" style="height: 534px">
                         <tr>
-                            <td style="border:1px; border-bottom-color:Navy; border-bottom-style:solid; border-top-color:Navy; border-top-style:solid  " colspan="2" class="auto-style3" rowspan="1">
+                            <td style="border:1px; border-bottom-color:Navy; border-bottom-style:solid; border-top-color:Navy; border-top-style:solid  " class="auto-style3" rowspan="1">
                                 <div>
                             <asp:Menu ID="Menu1" runat ="server" BackColor="Transparent" 
                                     DynamicHorizontalOffset="2" Font-Names="Verdana" Font-Size="1.5em" 
@@ -97,9 +101,6 @@
                             </td>
                         </tr>
                     </table>
-                </td>
-            </tr>
-        </table>
     </form>
 </body>
 </html>

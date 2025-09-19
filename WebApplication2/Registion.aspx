@@ -16,6 +16,25 @@
         }
        
 
+        .auto-style8 {
+            width: 95px;
+            height: 41px;
+        }
+        .auto-style9 {
+            width: 192px;
+            height: 41px;
+        }
+        .auto-style10 {
+            width: 221px;
+            height: 41px;
+        }
+       
+
+        .auto-style11 {
+            width: 458px;
+        }
+       
+
     </style>
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
@@ -25,7 +44,7 @@
        
     <center>
         <strong><span style="font-size: 14pt"></span></strong>
-   <br />
+   
         <table>
             <tr>
                 <td>
@@ -34,18 +53,18 @@
                             <td align="right" colspan="3" style="font-weight: bold; font-family: Verdana; " class="auto-style7">
                                 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
                                 Register</td>
-                            <hr />
+                           
                         </tr>
                         <tr>
-                            <td style="width: 95px; font-weight: bold; font-family: Verdana; font-size: 8pt;" align="right">
+                            <td style="font-weight: bold; font-family: Verdana; font-size: 8pt;" align="right" class="auto-style8">
                                 &nbsp;
                                 <asp:Label ID="Label1" runat="server" ForeColor="Red" Text="*"></asp:Label>
-                                <span style="font-size: 10pt">First Name:</span></td>
-                            <td align ="left" class="auto-style6"  >
-                                <asp:TextBox ID="txtfname" runat="server" Width="217px" Height="25px" />
+                                <span style="font-size: 10pt">First&nbsp;&nbsp; Name:</span></td>
+                            <td align ="left" class="auto-style9"  >
+                                <asp:TextBox ID="txtfname" runat="server" Width="219px" Height="25px" />
                                 
                             </td>
-                            <td class="auto-style5">
+                            <td class="auto-style10">
 
                                 <asp:RequiredFieldValidator ID="RequiredFieldValidator1" runat="server" ControlToValidate="txtfname" Display="Dynamic" ErrorMessage="Required field" ForeColor="Red" SetFocusOnError="True"></asp:RequiredFieldValidator>
 
@@ -97,21 +116,18 @@
                         
                         </table>
                 </td>
-                <td style="width: 146px">
-                    <%--<asp:ValidationSummary ID="ValidationSummary1" runat="server" Height="153px" />--%>
-                </td>
             </tr>
             
         </table>
      
                     <table>
-                        <tr><td align ="center" style="width: 495px" ><asp:Button ID="Button1" runat="server" Text="Register" OnClick="Button1_Click1" BackColor="#0066FF" ForeColor="White" Width="124px" Height="48px"   />
+                        <tr><td align ="center" class="auto-style11" ><asp:Button ID="Button1" runat="server" Text="Register" OnClick="Button1_Click1" BackColor="#0066FF" ForeColor="White" Width="124px" Height="48px"   />
                        </td>
                         </tr>
                         
                     </table>
         <br/>
-    </center>
+   
         <table>
                         <tr>
                             <td class="auto-style3">
@@ -119,4 +135,5 @@
                                 &nbsp;</td>
                             </tr>
             </table>
+         </center>
     </asp:Content>

@@ -1,0 +1,21 @@
+﻿SET IDENTITY_INSERT [dbo].[rgtab] ON
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (4, N'somnath', N'Mithari', N'Soma', N'Soma!123  ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (5, N'Prathmesh', N'mithari', N'Pratham', N'4566      ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (6, N'Annasaheb', N'Gavade ', N'gavade gurugi', N'453       ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (11, N'somnath', N'mithari', N'somami', N'123       ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (12, N'somnath', N'mithari', N'somami', N'123       ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (13, N'somnath', N'mithari', N'somami', N'123       ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (14, N'somnath', N'mithari', N'somami', N'123       ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (17, N'somnath', N'mithari', N'somami', N'123       ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (18, N'abhi', N'kadam', N'abhi', N'9697      ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (19, N'kunal', N'sankapal', N'kunal', N'96        ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (27, N'somnath', N'mithari', N'somnath', N'123       ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (28, N'Sanket', N'Gavde', N'sanketgavde', N'          ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (29, N'Sanket', N'Gavde', N'sanketgavde', N'Sanket@123')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (30, N'', N'', N'', N'          ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (31, N'', N'', N'', N'          ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (32, N'', N'', N'', N'          ')
+INSERT INTO 
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (33, N'', N'', N'', N'          ')
+INSERT INTO [dbo].[rgtab] ([Id], [Fname], [LName], [Username], [Password]) VALUES (34, N'Abhishek ', N'kadam', N'abhikadam', N'Abhi@123  ')
+SET IDENTITY_INSERT [dbo].[rgtab] OFF

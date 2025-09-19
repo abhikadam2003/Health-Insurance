@@ -6,9 +6,13 @@
             width: 1577px;
             height:500px;
         }
+    .auto-style5 {
+        width: 1561px;
+        height: 414px;
+    }
     </style>
     
 </asp:Content>
 <asp:Content ID="Content2" ContentPlaceHolderID="ContentPlaceHolder1" runat="server">
-    <img src="NewFolder1/Images/WhatsApp%20Image%202023-12-22%20at%208.06.20%20AM.jpeg" class="auto-style4" />
+    <img src="NewFolder1/Images/WhatsApp%20Image%202023-12-22%20at%208.06.20%20AM.jpeg" class="auto-style5" />
 </asp:Content>
